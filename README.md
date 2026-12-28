@@ -9,10 +9,10 @@
 </p>
 
 ### Credits & Attribution
-- **Nimi** — Original Modelbench
-- **Swoopz** — ModelbenchCB v1.1.0
-- **ChristofuPH** — UI/UX, Icons, & Branding Design
-- **Em Z** — UI Icons
+- **Nimi** - Original Modelbench
+- **Swoopz** - ModelbenchCB v1.1.0
+- **ChristofuPH** - UI/UX, Icons, & Branding Design
+- **Em Z** - UI Icons
 
 ### Release
 No public build is available yet. Check back here (or in the **Releases** tab) when the first release goes live!
