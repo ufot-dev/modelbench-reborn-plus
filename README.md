@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="MODELBENCH%20REBORN%2B.png" alt="Modelbench Reborn+" width="420">
+  <img src="MODELBENCH%20REBORN%2B.png" alt="Modelbench Reborn+" width="720">
 </p>
 
 <h1 align="center">Modelbench Reborn+</h1>
