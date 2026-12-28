@@ -7,7 +7,6 @@
   <b>Status:</b> Pre-release / Coming Soon<br>
   An upgraded continuation of ModelbenchCB v1.1.0.
 </p>
----
 
 ### Credits & Attribution
 - **Nimi** — Original Modelbench
@@ -15,7 +14,8 @@
 - **ChristofuPH** — UI/UX, Icons, & Branding Design
 - **Em Z** — UI Icons
 
----
-
 ### Release
 No public build is available yet. Check back here (or in the **Releases** tab) when the first release goes live!
+
+### Found a Bug?
+Report bugs directly in the **[Issues](https://github.com/ufot-dev/modelbench-reborn-plus/issues/new/choose)** tab—please include your version number, steps to reproduce, and a screenshot or short video if possible.
