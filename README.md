@@ -19,3 +19,6 @@ No public build is available yet. Check back here (or in the **Releases** tab) w
 
 ### Found a Bug?
 Report bugs directly in the **[Issues](https://github.com/ufot-dev/modelbench-reborn-plus/issues/new/choose)** tab—please include your version number, steps to reproduce, and a screenshot or short video if possible.
+
+### Development Note
+This project is 75% vibe-coded with AI assistance, Dev are still learning.
