@@ -16,7 +16,7 @@
 ---
 
 ### About Modelbench Reborn+
-**Modelbench Reborn+** started out as *ModelbenchCB+* a private build before being converted and released publicly for the community to use. Built as an upgraded continuation of **ModelbenchCB v1.1.0**, it blends the familiar workflow of Modelbench with UI inspiration from **Blender** and **Paint.NET**, improved viewport performance, expanded modeling and texturing tools, and experimental **Blockbench** support—while staying customizable if you prefer the classic look and feel.
+**Modelbench Reborn+** started out as *ModelbenchCB+* a private build before being converted and released publicly for the community to use. Built as an upgraded continuation of **ModelbenchCB v1.1.0**, it blends the familiar workflow of Modelbench with UI inspiration from **Blender** and **Paint.NET**, improved viewport performance, expanded modeling and texturing tools, and experimental **Blockbench** support while staying customizable if you prefer the classic look and feel.
 
 ### Project Status & Roadmap
 This release is currently a **transitional build** that may become a permanent community project over time. While the current version is heavily AI-assisted ("vibe-coded"), **I** plan to gradually rewrite and transition the codebase to hand-written code while learning, focusing on reliable Quality of Life (QoL) improvements that stay fully compatible and won't break models when imported into **Mine-imator 2.1** or community mods.
@@ -30,7 +30,7 @@ This project respects the original creators and their work. If **Nimi** or **Swo
 Get the latest **Windows Installer (`.exe`)** or **Portable (`.zip`)** build, along with the full list of features and patch notes, on the **[Releases](https://github.com/ufot-dev/modelbench-reborn-plus/releases/latest)** page.
 
 ### Found a Bug?
-Report bugs directly in the **[Issues](https://github.com/ufot-dev/modelbench-reborn-plus/issues/new/choose)** tab—please include your version number, steps to reproduce, and a screenshot or short video if possible.
+Report bugs directly in the **[Issues](https://github.com/ufot-dev/modelbench-reborn-plus/issues/new/choose)** tab please include your version number, steps to reproduce, and a screenshot or short video if possible.
 
 ### Credits & Attribution
 - **Nimi** - Original Modelbench
@@ -39,4 +39,4 @@ Report bugs directly in the **[Issues](https://github.com/ufot-dev/modelbench-re
 - **Em Z** - UI Icons
 
 ### Development Note
-This project is currently ~75% vibe-coded with AI assistance; the dev is still learning and working toward transitioning it to human-written code.
+This project is currently... 75% vibe-coded with AI assistance; the dev is still learning and working toward transitioning it to human-written code.
