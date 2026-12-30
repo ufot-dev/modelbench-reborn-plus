@@ -15,8 +15,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ufot-dev/modelbench-reborn-plus/releases/latest"><b>Download Latest Release</b></a> ·
-  <a href="https://github.com/ufot-dev/modelbench-reborn-plus/issues/new/choose"><b>Report a Bug / Suggest a Feature</b></a>
+  <a href="https://github.com/ufot-dev/modelbench-reborn-plus/releases/latest"><b>⬇️ Download Latest Release</b></a> ·
+  <a href="https://github.com/ufot-dev/modelbench-reborn-plus/discussions/categories/features-added"><b>✨ Features Added</b></a> ·
+  <a href="https://github.com/ufot-dev/modelbench-reborn-plus/issues/new/choose"><b>🐛 Report a Bug / Suggest a Feature</b></a> ·
+  <a href="https://github.com/ufot-dev/modelbench-reborn-plus/discussions/categories/splash-screen-renders"><b>🖼️ Submit a Splash Screen Render</b></a>
 </p>
 
 ---
@@ -37,6 +39,15 @@
 <p align="center">
   <img src="screenshots/Car%20Preview.png" alt="Modelbench Reborn+ Car Preview" width="98%">
 </p>
+
+<p align="center">
+  Want to see every new feature in action? Check out image and video showcases in <b><a href="https://github.com/ufot-dev/modelbench-reborn-plus/discussions/categories/features-added">Features Added</a></b>.
+</p>
+
+---
+
+### Get Featured on the Splash Screen!
+Want to see your model render featured on the **Modelbench Reborn+** splash screen in the next update? Submit your best renders (**560×250** pixels) in **[Splash Screen Renders](https://github.com/ufot-dev/modelbench-reborn-plus/discussions/categories/splash-screen-renders)** for a chance to be selected and credited in-app.
 
 ---
 
