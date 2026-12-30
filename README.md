@@ -53,4 +53,13 @@ Get the latest **Windows Installer (`.exe`)** or **Portable (`.zip`)** build, al
 
 ### Found a Bug or Have a Suggestion?
 - **Bug Reports:** Report bugs directly in the **[Issues](https://github.com/ufot-dev/modelbench-reborn-plus/issues/new/choose)** tab. Please include your version number, steps to reproduce, and a screenshot or short video if possible.
-- **Suggestions & Feature Requests:** Share your ideas in the **[Issues](https://github.com/ufot-dev/modelbench-reborn-plus/issues/new/choose)** tab or start a thread in **[Discussions](
+- **Suggestions & Feature Requests:** Share your ideas in the **[Issues](https://github.com/ufot-dev/modelbench-reborn-plus/issues/new/choose)** tab or start a thread in **[Discussions](https://github.com/ufot-dev/modelbench-reborn-plus/discussions)**.
+
+### Credits & Attribution
+- **Nimi** - Original Modelbench
+- **Swooplezz** - ModelbenchCB v1.1.0
+- **ChristofuPH** - UI/UX, Icons, & Branding Design
+- **Em Z** - UI Icons
+
+### Development Note
+This project is currently ~70% vibe-coded with AI assistance; I am still learning and working toward transitioning it to human-written code.
