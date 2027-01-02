@@ -4,7 +4,7 @@
 
 <h1 align="center">Modelbench Reborn+</h1>
 <p align="center">
-  <b>Status:</b> Released (v0.1.5)<br>
+  <b>Status:</b> Released (v0.1.6)<br>
   An upgraded continuation of ModelbenchCB v1.1.0.
 </p>
 
